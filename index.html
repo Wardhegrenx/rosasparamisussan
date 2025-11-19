@@ -1,73 +1,39 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Para Sussan Castro</title>
-<style>
-body {
-margin: 0;
-padding: 0;
-overflow: hidden;
-font-family: 'Segoe UI', sans-serif;
-color: white;
-text-align: center;
-}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Sussan Castro</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      text-align: center;
+      background: linear-gradient(#0a0a33, #1a1a50);
+      height: 100vh;
+      overflow-x: hidden;
+    }
 
+    @keyframes dayNight {
+      0% { background: linear-gradient(#0a0a33, #1a1a50); }
+      50% { background: linear-gradient(#ff9933, #ffcc66); }
+      100% { background: linear-gradient(#0a0a33, #1a1a50); }
+    }
 
-/* Fondo con transición amanecer/anochecer */
-@keyframes dayNight {
-0% { background: linear-gradient(#0a0a33, #1a1a50); }
-50% { background: linear-gradient(#ff9933, #ffcc66); }
-100% { background: linear-gradient(#0a0a33, #1a1a50); }
-}
+    body { animation: dayNight 15s ease-in-out infinite; }
 
+    h1 {
+      margin-top: 20px;
+      font-size: 2.2rem;
+      text-shadow: 0 0 6px rgba(255,255,255,0.7);
+    }
 
-body {
-animation: dayNight 15s ease-in-out infinite;
-}
-
-
-h1 {
-margin-top: 40px;
-font-size: 2.2rem;
-text-shadow: 0 0 6px rgba(255,255,255,0.7);
-}
-
-
-p {
-width: 80%;
-margin: 20px auto;
-font-size: 1.2rem;
-line-height: 1.6;
-text-shadow: 0 0 6px rgba(0,0,0,0.6);
-}
-
-
-/* Estrellas */
-.star {
-position: absolute;
-width: 3px;
-height: 3px;
-background: white;
-border-radius: 50%;
-opacity: 0.8;
-animation: twinkle 2s infinite ease-in-out;
-}
-
-
-@keyframes twinkle {
-0%, 100% { opacity: 0.2; }
-50% { opacity: 1; }
-}
-
-
-/* Pétalos cayendo */
-.petal {
-position: absolute;
-width: 18px;
-height: 18px;
-background: white;
-border-radius: 70% 30% 70% 30%;
-opacity: 0.9;
-</html>
+    p {
+      width: 90%;
+      margin: 20px auto;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      text-shadow: 0 0 6px rgba(0,0,0,0.6);
+    }
